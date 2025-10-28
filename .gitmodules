@@ -1,0 +1,3 @@
+[submodule "external/vmlinux.h"]
+	path = external/vmlinux.h
+	url = https://github.com/libbpf/vmlinux.h.git
